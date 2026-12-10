@@ -1,3 +1,5 @@
+const prompt = require("prompt-sync")();
+const alert = console.log;
 const seats = [false, false, false, false, false, false, false, false, false, false];
 
 function findFreeSeat(start, end) {
