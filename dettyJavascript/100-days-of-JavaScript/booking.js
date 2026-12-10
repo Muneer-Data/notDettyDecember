@@ -3,9 +3,9 @@ const alert = console.log;
 const seats = [false, false, false, false, false, false, false, false, false, false];
 
 function findFreeSeat(start, end) {
-  for (let i = start; i < end; i++) {
-    if (seats[i] === false) {
-      return i;
+  for (let index = start; index < end; index++) {
+    if (seats[index] === false) {
+      return index;
     }
   }
   return -1;
